@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7f3">
+  <title>Downtube — Keep the good stuff.</title>
+  <meta name="description" content="Save YouTube videos as MP3 or MP4 with a small, native Mac app. Downloads and conversions stay on your Mac.">
+  <meta property="og:title" content="Downtube — Keep the good stuff.">
+  <meta property="og:description" content="A calmer way to save YouTube videos and audio on your Mac.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://downtube.leolunelove.chatgpt.site/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#" aria-label="Downtube home"><img src="assets/app-icon.png" width="32" height="32" alt=""><span>downtube</span></a>
+    <nav aria-label="Main navigation"><a href="#how-it-works">How it works</a><a href="#questions">Questions</a></nav>
+    <button class="button small" data-get-app>Get the Mac app</button>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">A calmer way to download.</p>
+        <h1 id="hero-title">Keep the<br>good stuff<span class="sage-stop">.</span></h1>
+        <p class="hero-description">Turn a YouTube link into a video or audio file. A small Mac app that keeps things simple, and your files on your Mac.</p>
+        <div class="hero-actions"><button class="button primary" data-get-app>Download for Mac</button><button class="text-button" id="see-demo">Try the preview</button></div>
+        <p class="fine">Mac preview 1.3.0 <span>·</span> Apple silicon <span>·</span> macOS 14+</p>
+      </div>
+      <div class="hero-product reveal" id="app-preview" aria-label="Interactive app preview. No videos are downloaded in this demonstration.">
+        <div class="preview-meta"><span>MADE TO FEEL AT HOME</span><span>ON YOUR MAC</span></div>
+        <div class="mac-window" data-state="ready">
+          <div class="mac-toolbar"><div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div><span>Downloads</span><button class="more" aria-label="Preview app settings" aria-expanded="false"><span aria-hidden="true">•••</span></button></div>
+          <div class="mac-main">
+            <div class="link-input"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9.5 14.5 5-5m-7 9 1.5-1.5m-3-5-1.5 1.5a4.2 4.2 0 0 0 6 6l3-3m-3-9 3-3a4.2 4.2 0 0 1 6 6L18 12"/></svg><input aria-label="Example YouTube video link" value="https://youtu.be/coastline01" readonly><button id="paste-demo" aria-label="Preview pasting a video link">Paste</button></div>
+            <div class="video-content"><div class="video-inner">
+              <div class="video-info"><img src="assets/coast.svg" alt="Illustrated coastline thumbnail" width="56" height="46"><div><p class="video-title">A moment on the coast</p><p class="video-meta">North Shore Films · 03:42</p></div></div>
+              <div class="export-row"><label class="sr-only" for="demo-format">Preview format</label><select id="demo-format"><option value="mp4">MP4</option><option value="mp3">MP3</option></select><label class="sr-only" for="demo-quality">Preview quality</label><select id="demo-quality"><option>1080p</option><option>720p</option><option>Best available</option></select><button class="app-action" id="demo-download"><span class="action-mark" aria-hidden="true"></span><span class="action-label">Download</span></button></div>
+            </div></div>
+            <p class="loading-note" aria-hidden="true">Getting video details…</p>
+            <div class="job-status" hidden><span id="job-label">Saving video</span><button id="cancel-demo">Cancel</button></div>
+            <div class="app-footer"><span><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2.5 6V4.5h5l2 2h8v9h-15Z"/></svg>Downloads</span><span id="demo-status">≈ 42 MB</span></div>
+          </div>
+          <div class="app-progress" aria-hidden="true"><span></span></div>
+          <div class="preview-settings" hidden><div><strong>Settings</strong><button id="close-preview-settings">Done</button></div><p>Save location<span>Downloads</span></p><p>Software update<span>Downloads 1.3.0</span></p><p class="preview-setting-note">Private update channel · This Mac only</p></div>
+          <span class="sr-only" id="demo-announcement" aria-live="polite"></span>
+        </div>
+        <div class="preview-under"><span>Interactive app preview</span><button id="replay-demo">Replay</button></div>
+        <div class="output-file" aria-hidden="true"><span class="file-icon">MP4</span><div><strong>A moment on the coast.mp4</strong><span>Saved to Downloads</span></div><span class="file-check">✓</span></div>
+      </div>
+    </section>
+
+    <section class="format-section" id="how-it-works" aria-labelledby="format-title">
+      <div class="wrap">
+        <div class="section-top reveal"><div><p class="eyebrow">A link in. A file out.</p><h2 id="format-title">Two ways<br>to keep it.</h2></div><div class="format-switch" role="group" aria-label="Explore formats"><button data-format="mp4" aria-pressed="true">Video</button><button data-format="mp3" aria-pressed="false">Audio</button></div></div>
+        <div class="format-showcase reveal">
+          <div class="format-art" data-format="mp4"><div class="video-sheet"><img src="assets/coast.svg" alt="An illustrated coastline used in the video preview"><span class="duration">03:42</span><span class="play-glyph" aria-hidden="true"></span></div><div class="format-file"><span id="large-extension">.mp4</span><span id="format-file-label">VIDEO FILE</span></div></div>
+          <div class="format-copy"><span class="format-tag" id="format-tag">THE WHOLE PICTURE</span><h3 id="format-headline">For the flight<br>home.</h3><p id="format-description">Save the video as an MP4, ready to watch when you’re away from a connection. Choose the quality that fits.</p><span class="format-detail" id="format-detail">H.264 video · AAC audio</span></div>
+        </div>
+        <div class="steps reveal"><div><span class="step-symbol" aria-hidden="true">⌘V</span><h3>Paste a link.</h3><p>Copy a YouTube video link. Paste it, or drop it into the app.</p></div><div><span class="step-symbol" aria-hidden="true">MP3 / MP4</span><h3>Make it yours.</h3><p>Pick audio or video, choose a quality and set your save folder.</p></div><div><span class="step-symbol" aria-hidden="true">✓</span><h3>Get on with your day.</h3><p>Download, pause or pick up later. Your finished file is right where you want it.</p></div></div>
+      </div>
+    </section>
+
+    <section class="local-section wrap" aria-labelledby="local-title">
+      <div class="local-heading reveal"><p class="eyebrow">Considered, down to the details.</p><h2 id="local-title">Less in the way.<br>More on your Mac.</h2><p>A useful little app should feel like it belongs.</p></div>
+      <div class="principles reveal"><article><h3>Native by nature.</h3><p>Mac menus, familiar shortcuts and a compact window that makes room when you need it.</p></article><article><h3>Converted locally.</h3><p>Downloading and conversion happen on your Mac. No app server handles your videos.</p></article><article><h3>A little breathing room.</h3><p>Clear progress, gentle transitions and a quiet saved state. No extra fuss when the job is done.</p></article></div>
+    </section>
+
+    <section class="questions wrap" id="questions" aria-labelledby="questions-title">
+      <div class="reveal"><p class="eyebrow">The useful details.</p><h2 id="questions-title">A few good<br>questions.</h2></div>
+      <div class="faq-list reveal">
+        <details><summary>Which Macs does it work on?<span aria-hidden="true"></span></summary><p>The current preview is for Apple silicon Macs running macOS 14 or later. An Intel build is not included.</p></details>
+        <details><summary>Can I save just the audio?<span aria-hidden="true"></span></summary><p>Yes. Choose MP3 and a bitrate from 128 to 320 kbps. For video, choose MP4; the app creates H.264 video with AAC audio for playback in QuickTime.</p></details>
+        <details><summary>Where do my downloads go?<span aria-hidden="true"></span></summary><p>Files save to your Downloads folder by default. You can choose another folder in the app. Existing files are never overwritten, and clearing history keeps your downloaded files.</p></details>
+        <details><summary>What can I download?<span aria-hidden="true"></span></summary><p>Public, unrestricted YouTube videos that you’re permitted to save. Private, paid, DRM-protected, age-restricted and actively live videos are not supported. Playlists and channels are not included. YouTube can change or block access.</p></details>
+        <details><summary>What should I know about this preview?<span aria-hidden="true"></span></summary><p>This is a locally signed preview, tested on this Mac. It isn’t Apple Developer ID signed or notarized for public distribution. The installer currently opens as Downloads. App updates use a private channel on this Mac.</p></details>
+      </div>
+    </section>
+
+    <section class="closing wrap reveal"><img src="assets/app-icon.png" alt="Downtube app icon" width="66" height="66"><h2>Your next good find.<br>Saved for later.</h2><button class="button primary" data-get-app>Download for Mac</button><p class="fine">Mac preview 1.3.0 · Apple silicon · macOS 14+</p></section>
+  </main>
+
+  <footer class="site-footer wrap"><a class="brand" href="#" aria-label="Downtube home"><span>downtube</span></a><p>A little utility. A little more yours.</p><span>Made for Mac.</span></footer>
+
+  <dialog id="download-dialog" aria-labelledby="download-title"><button class="dialog-close" aria-label="Close download details">×</button><img src="assets/app-icon.png" alt="" width="54" height="54"><p class="eyebrow">THE MAC PREVIEW</p><h2 id="download-title">A small home<br>for your downloads.</h2><p class="download-compat">Version 1.3.0 · Apple silicon · macOS 14+</p><p class="preview-note">Locally signed and tested on this Mac. This preview isn’t notarized for public distribution.</p><button class="button primary" id="start-download">Download the Mac preview</button><div class="download-progress" hidden><div class="download-track" role="progressbar" aria-label="Download preparation" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><span></span></div><p id="download-progress-label" role="status">Preparing your download…</p></div><p class="download-error" role="alert" hidden></p><p class="installation-note">Open the disk image, then drag <strong>Downloads</strong> into Applications.</p></dialog>
+</body>
+</html>
